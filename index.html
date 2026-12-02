@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SSE Live Projects · Data Science Placements</title>
+<meta name="description" content="Showcase and live analytics projects by M.Sc. Economics (Data Science) students, Symbiosis School of Economics, Pune.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand"><span class="dot"></span>SSE Live Projects</a>
+    <nav>
+      <a href="#problem">Why</a>
+      <a href="#showcase">Showcase</a>
+      <a href="#flagship">Flagship</a>
+      <a href="#firms">Firms</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#decisions">Decisions</a>
+    </nav>
+    <button class="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero dark">
+  <div class="wrap">
+    <p class="eyebrow">Symbiosis School of Economics, Pune · Placement Cell</p>
+    <h1>Proof, not pitches: live projects to place our Data Science students</h1>
+    <p class="lede">Six showcase projects built on public data, and live projects with 20 Pune firms. December 2026 to March 2027.</p>
+    <div class="hero-cta">
+      <a class="btn primary" href="#showcase">Explore the projects</a>
+      <a class="btn ghost" href="#decisions">Decisions needed</a>
+    </div>
+    <div class="countdown" id="countdown" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section id="problem" class="section">
+  <div class="wrap">
+    <p class="eyebrow">Why this plan</p>
+    <h2>Recruiters can’t yet see what our Data Science students can do</h2>
+    <div class="grid2">
+      <article class="card reveal"><p class="tag">What our students bring</p><p>M.Sc. Economics (Data Science) students who combine Python, R, SQL and machine learning with econometrics, so they can explain the economics behind the numbers as well as the model.</p></article>
+      <article class="card reveal"><p class="tag">What recruiters are missing</p><p>A way to see that work. Firms don’t yet think of SSE as a place to hire data scientists, and a phone call or brochure doesn’t change that.</p></article>
+    </div>
+    <p class="callout reveal"><b>So we show the work:</b> published projects, a Demo Day, and real projects for Pune firms.</p>
+  </div>
+</section>
+
+<!-- TRACKS -->
+<section class="section alt">
+  <div class="wrap">
+    <p class="eyebrow">The plan</p>
+    <h2>Two tracks that give recruiters proof</h2>
+    <div class="grid2">
+      <article class="card track reveal">
+        <p class="tag">Track 1 · Showcase</p>
+        <h3>Students build 6 projects on public data</h3>
+        <p>Built in 6 weeks with a faculty mentor, published online and shown at a Demo Day. They become the proof we attach to every pitch.</p>
+      </article>
+      <article class="card track reveal">
+        <p class="tag">Track 2 · Live</p>
+        <h3>20 Pune firms get a free 8-week project</h3>
+        <p>A firm gives one real problem and 30 minutes a week. A student team delivers a dashboard or model, then asks for interviews.</p>
+      </article>
+    </div>
+    <div class="result reveal">🎓 Both tracks lead to the same goal: summer internships for first-years from <b>28 April 2027</b>, and jobs for final-years before they graduate in <b>mid-May</b>.</div>
+  </div>
+</section>
+
+<!-- SHOWCASE -->
+<section id="showcase" class="section">
+  <div class="wrap">
+    <p class="eyebrow">Track 1 · Showcase projects</p>
+    <h2>Six projects students can build now</h2>
+    <p class="sub">Filter by the skill a recruiter hires for. Click a project for its data, skills, plan and target firms.</p>
+    <div class="chips" id="skillChips" role="toolbar" aria-label="Filter projects by skill"></div>
+    <div class="grid3" id="projectGrid"></div>
+  </div>
+</section>
+
+<!-- FLAGSHIP -->
+<section id="flagship" class="section dark">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Flagship showcase</p>
+      <h2>Ask Pune Inc.: a GenAI assistant for Pune’s companies</h2>
+      <p>A chat assistant that answers questions about Pune’s listed companies from their annual reports, and shows where each answer came from.</p>
+      <p><b>Why it gets attention:</b> at the Demo Day, each visiting firm can ask it about its own company. Every firm is exploring GenAI, and few campuses can show one that works and has been tested.</p>
+      <div class="mock" aria-label="Sketch of the planned interface">
+        <p class="mock-label">Planned interface (concept, not yet built)</p>
+        <div class="mock-q">“What did [Company] say about capacity expansion in its latest annual report?”</div>
+        <div class="mock-a">Answer written by the assistant, followed by <span class="cite">[Annual Report 2025-26, p. __]</span> citations the reader can check.</div>
+      </div>
+    </div>
+    <div>
+      <p class="tag light">Six-week build: click a step</p>
+      <ol class="stepper" id="stepper"></ol>
+      <div class="step-detail" id="stepDetail" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEMO DAY -->
+<section class="section alt">
+  <div class="wrap">
+    <p class="eyebrow">Getting attention</p>
+    <h2>From student work to recruiter interviews</h2>
+    <div class="flow">
+      <div class="card reveal"><p class="big">1</p><h3>Build</h3><p>14 Dec – 31 Jan. Teams of 3–4 students, one faculty mentor, review every two weeks.</p></div>
+      <div class="arrow">→</div>
+      <div class="card reveal"><p class="big">2</p><h3>Publish</h3><p>Code on GitHub, a page on the SSE website, a 3-minute video and a LinkedIn post for each project.</p></div>
+      <div class="arrow">→</div>
+      <div class="card reveal"><p class="big">3</p><h3>Demo Day</h3><p>Mid-February at SSE. Invite the 20 firms, alumni and MCCIA members to see the projects working.</p></div>
+      <div class="arrow">→</div>
+      <div class="card reveal"><p class="big">4</p><h3>Convert</h3><p>Ask each visiting firm for interviews, internships or a live project.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FIRMS -->
+<section id="firms" class="section">
+  <div class="wrap">
+    <p class="eyebrow">Track 2 · Live projects</p>
+    <h2>20 Pune firms we plan to approach</h2>
+    <p class="sub">These are proposed projects. No firm has agreed to take part yet.</p>
+    <div class="firm-tools">
+      <input type="search" id="firmSearch" placeholder="Search firm or sector…" aria-label="Search firms">
+      <div class="chips" id="tierChips" role="toolbar" aria-label="Filter firms by tier"></div>
+    </div>
+    <p class="sub" id="firmCount"></p>
+    <div class="firm-list" id="firmList"></div>
+  </div>
+</section>
+
+<!-- OFFER -->
+<section class="section alt">
+  <div class="wrap">
+    <p class="eyebrow">The offer to firms</p>
+    <h2>An easy yes: no cost, little effort for the firm</h2>
+    <div class="grid2">
+      <article class="card reveal"><p class="tag">What the firm gets</p>
+        <ul><li>A working dashboard, model or automated report, with the code</li><li>A team trained in Python, R, SQL, machine learning and econometrics</li><li>A faculty mentor who reviews the work first</li><li>An early look at interns and hires</li></ul></article>
+      <article class="card reveal"><p class="tag">What the firm gives</p>
+        <ul><li>One problem statement and one contact person</li><li>30 minutes a week (online is fine)</li><li>Anonymised or sample data, under its own NDA</li></ul></article>
+    </div>
+    <p class="pill">8 weeks · mid-January to late March · final presentation at the firm’s office</p>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline" class="section">
+  <div class="wrap">
+    <p class="eyebrow">Timeline</p>
+    <h2>Both tracks fit before summer internships begin</h2>
+    <div class="chips" id="trackChips" role="toolbar" aria-label="Show track"></div>
+    <ol class="timeline" id="timelineList"></ol>
+  </div>
+</section>
+
+<!-- TARGETS -->
+<section class="section alt">
+  <div class="wrap">
+    <p class="eyebrow">Targets</p>
+    <h2>What success looks like by March</h2>
+    <div class="grid4">
+      <div class="stat reveal"><p class="num" data-count="20">20</p><p>firms pitched by 18 December</p></div>
+      <div class="stat reveal"><p class="num" data-count="6">6</p><p>showcase projects published by 31 January</p></div>
+      <div class="stat reveal"><p class="num" data-text="4–6">4–6</p><p>live projects running from mid-January</p></div>
+      <div class="stat reveal"><p class="num" data-count="10" data-suffix="+">10+</p><p>firms attending the February Demo Day</p></div>
+    </div>
+    <p class="note">These are targets, not results. The real measure is internship and job interviews for the Data Science batch.</p>
+  </div>
+</section>
+
+<!-- DECISIONS -->
+<section id="decisions" class="section dark">
+  <div class="wrap">
+    <p class="eyebrow">Decisions needed</p>
+    <h2>Five approvals to start this week</h2>
+    <p class="sub light">Tick each one as it’s agreed. Ticks are saved in this browser only.</p>
+    <ul class="checklist" id="checklist"></ul>
+    <div class="progress"><div class="bar" id="approvalBar"></div></div>
+    <p class="progress-label" id="approvalLabel"></p>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>Placement Cell · Symbiosis School of Economics, Pune · Proposal, December 2026</p>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<dialog id="projectDialog" aria-labelledby="dlgTitle">
+  <button class="close" aria-label="Close">✕</button>
+  <div id="dlgBody"></div>
+</dialog>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
